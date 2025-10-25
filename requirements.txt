@@ -1,0 +1,13 @@
+ultralytics>=8.0.0
+opencv-python>=4.5.0
+tensorflow>=2.10.0
+tflite-runtime>=2.10.0
+RPi.GPIO>=0.7.0
+numpy>=1.21.0
+Pillow>=9.0.0
+scikit-learn>=1.0.0
+# To set up the environment, run the following commands:
+# 1. pip install -r requirements.txt
+# 2. python collect_data.py
+# 3. python train_model.py
+# 4. python main.py
